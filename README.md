@@ -1,4 +1,4 @@
-# lid-cavity
+
 2D D2Q9 LBM (lattice Boltzmann) solver for the lid-driven cavity, written in CUDA.
 It runs lid-driven cavity (Ghia et al. 1982).
 
